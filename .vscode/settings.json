@@ -1,11 +1,9 @@
+// 1. .vscode/settings.json（指定編輯器使用 Homebrew 內建的 clangd）
 {
-  "clangd.path": "/usr/local/opt/llvm/bin/clangd",
-  "clangd.arguments": [
-    "--compile-commands-dir=build",
-    "--experimental-modules-support",
-    "--background-index",
-    "--header-insertion=never"
-  ],
-  "C_Cpp.intelliSenseEngine": "disabled",
-  "cSpell.enabled": false
+    // "clangd.path": "/opt/homebrew/opt/llvm/bin/clangd",
+	"clangd.path": "/usr/local/opt/llvm/bin/clangd",
+    "clangd.arguments": [
+        "--background-index",
+        "--header-insertion=never"
+    ]
 }

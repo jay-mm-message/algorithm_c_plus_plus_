@@ -1,23 +1,21 @@
+// 2 .vscode/tasks.json（按 F5 自動編譯並產生模組快取）
+// 4. .clangd（放在專案根目錄，消除 import std; 紅線）
 {
-  "version": "2.0.0",
-  "tasks": [
-    {
-      "label": "Build Current C++ File",
-      "type": "shell",
-      "command": "python3",
-      "args": [
-        "${workspaceFolder}/.vscode/build_current.py",
-        "${relativeFile}"
-      ],
-      "group": {
-        "kind": "build",
-        "isDefault": true
-      },
-      "presentation": {
-        "reveal": "always",
-        "panel": "shared",
-        "clear": true
-      }
-    }
-  ]
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "C/C++: build active file",
+            //"command": "CLANG=/opt/homebrew/opt/llvm/bin/clang++; STD_CPPM=/opt/homebrew/opt/llvm/share/libc++/v1/std.cppm; mkdir -p /tmp/cpp_modules \"${workspaceFolder}/build\" && ([ -f /tmp/cpp_modules/std.pcm ] || $CLANG -std=c++23 -stdlib=libc++ -Wno-reserved-module-identifier --precompile -o /tmp/cpp_modules/std.pcm $STD_CPPM) && $CLANG -fdiagnostics-color=always -std=c++23 -stdlib=libc++ -fmodule-file=std=/tmp/cpp_modules/std.pcm -g \"${file}\" /tmp/cpp_modules/std.pcm -o \"${workspaceFolder}/build/current_active_app\"",
+            "command": "LLVM_DIR=/usr/local/opt/llvm; CLANG=$LLVM_DIR/bin/clang++; STD_CPPM=$(find -L $LLVM_DIR -name 'std.cppm' | head -n 1); mkdir -p /tmp/cpp_modules \"${workspaceFolder}/build\" && ([ -f /tmp/cpp_modules/std.pcm ] || $CLANG -std=c++23 -stdlib=libc++ -Wno-reserved-module-identifier --precompile -o /tmp/cpp_modules/std.pcm \"$STD_CPPM\") && $CLANG -fdiagnostics-color=always -std=c++23 -stdlib=libc++ -fmodule-file=std=/tmp/cpp_modules/std.pcm -g \"${file}\" /tmp/cpp_modules/std.pcm -o \"${workspaceFolder}/build/current_active_app\"",
+			"options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
 }
