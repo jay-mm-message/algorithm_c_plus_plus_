@@ -1,3 +1,9 @@
+# Executables
+app
+
+# vscode
+*.dSYM
+
 # Prerequisites
 *.d
 
