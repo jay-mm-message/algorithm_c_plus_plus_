@@ -1,0 +1,11 @@
+{
+  "clangd.path": "/usr/local/opt/llvm/bin/clangd",
+  "clangd.arguments": [
+    "--compile-commands-dir=build",
+    "--experimental-modules-support",
+    "--background-index",
+    "--header-insertion=never"
+  ],
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "cSpell.enabled": false
+}

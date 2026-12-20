@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run / Debug Current C++ File",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/current_active_app",
+      "args": [],
+      "cwd": "${fileDirname}",
+      "preLaunchTask": "Build Current C++ File"
+    }
+  ]
+//   "configurations": [
+//     {
+//       "name": "Run / Debug Current C++ File",
+//       "type": "cppdbg",
+//       "request": "launch",
+//       "program": "${workspaceFolder}/build/current_active_app",
+//       "args": [],
+//       "stopAtEntry": false,
+//       "cwd": "${fileDirname}",
+//       "environment": [],
+//       "externalConsole": true,  //false,
+//       "MIMode": "lldb",
+//       "preLaunchTask": "Build Current C++ File"
+//     }
+//   ]
+}
