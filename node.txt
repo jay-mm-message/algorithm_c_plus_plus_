@@ -1,1 +1,4 @@
 git@github.com:krahets/hello-algo.git
+
+leetcode:
+git@github.com:krahets/LeetCode-Book.git
