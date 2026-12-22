@@ -28,7 +28,7 @@ private:
 int main() {
   //   vector<int> numbers = {73, 18, 92, 41, 6,  85, 33, 57, 24, 69,
   //                          11, 48, 96, 30, 77, 2,  54, 63, 39, 81};
-  vector<int> numbers {2, 4, 5};
+  vector<int> numbers{2, 4, 5};
 
   BinarySearch bs(numbers);
   bs.display();
