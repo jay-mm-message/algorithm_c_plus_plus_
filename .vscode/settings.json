@@ -8,5 +8,13 @@
     ],
 	"editor.inlayHints.enabled": "off",
 	"editor.formatOnSave": true,
-	"editor.fontSize": 16,
+	"editor.fontSize": 17,
+
+	"workbench.colorTheme": "Solarized Light",
+    // "editor.fontSize": 18,
+    "editor.lineHeight": 28,
+    "editor.semanticHighlighting.enabled": true,
+    "editor.bracketPairColorization.enabled": false,
+    "editor.renderLineHighlight": "line",
+    "editor.minimap.enabled": false
 }
