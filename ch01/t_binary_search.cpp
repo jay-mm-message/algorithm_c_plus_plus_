@@ -4,13 +4,12 @@ using std::println;
 using std::vector;
 
 typedef vector<int>::iterator iter;
+typedef vector<int> vec_int;
 
 class BinarySearch {
 public:
-  BinarySearch(vector<int> vec) : _nums(vec) {
-    println("constructor called <Binary Search>");
-  }
-  ~BinarySearch() { println("destructor called <Binary Search>"); }
+  BinarySearch(vector<int> vec);
+  ~BinarySearch();
 
 public:
   bool sort();
@@ -35,7 +34,7 @@ int main() {
   bs.sort();
   bs.display();
 
-  vector<int> test_cast{0, 1, 8, 2, 4, 5};
+  vec_int test_cast{0, 1, 8, 2, 4, 5};
   for (int t : test_cast) {
     bs.go_algorithm(t);
   }
@@ -126,3 +125,9 @@ bool BinarySearch::sort() {
   }
   return true;
 }
+
+BinarySearch::BinarySearch(vector<int> vec) : _nums(vec) {
+  println("constructor called <Binary Search>");
+}
+
+~BinarySearch() { println("destructor called <Binary Search>"); }
